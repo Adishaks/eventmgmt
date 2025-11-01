@@ -1,0 +1,73 @@
+* {
+    font-family: "Libertinus Mono", monospace;
+}
+/*.carousel-caption h2 {
+  background: rgba(0,0,0,0.6);
+  display: inline-block;
+  padding: 10px;
+  border-radius: 10px;
+}*/
+
+.card:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease-in-out;
+margin-top: 10%;
+}
+.btn-primary {
+  background-color: #6f42c1;
+  border: none;
+}
+/* Fixed sticky footer */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: black; /* dark */
+    color: white;
+    text-align: center;
+    padding: 0.5rem 0 ;
+   /* z-index: 1000; /* ensures it stays above other content */
+}
+
+/* ---------- Modals ---------- */
+* Modal customization */
+.modal-content {
+  border-radius: 15px;
+}
+
+.modal-header {
+  background-color: #0d6efd;
+  color: white;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.modal-footer .btn-primary {
+  background-color: #6610f2;
+  border: none;
+}
+
+.modal-footer .btn-primary:hover {
+  background-color: #520dc2;
+}
+
+/* GALLERY*/
+
+.smallDIV {
+    bottom: 0;
+    width: 350px;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.571);
+    color: white;
+}
+
+#viewBTN2{
+    color: var(--brown);
+    border: solid var(--brown);
+}
+
+#viewBTN2:hover{
+    color: white;
+    background-color: var(--brown);
+}
